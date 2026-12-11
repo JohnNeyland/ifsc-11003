@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Red Planet Rovers: project purpose, sources, NASA image credits, accessibility features, and changes made from user feedback.">
+  <meta name="author" content="John Neyland">
+  <title>About | Red Planet Rovers</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/favicon.svg" alt="" width="32" height="32">
+        <span>Red Planet Rovers</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rovers.html">The Rovers</a></li>
+          <li><a href="timeline.html">Timeline</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="mars-101.html">Mars 101</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Behind the exhibit</p>
+        <h1>About This Project</h1>
+        <p class="lead">Red Planet Rovers is a final project for a Web Technologies course. It is an educational exhibit, not an official NASA website.</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <section class="section" aria-labelledby="purpose-title">
+        <h2 id="purpose-title">Purpose and design goals</h2>
+        <p>The goal was to tell the story of NASA's rover program in a way that is easy to scan, works on any screen size, and is usable with a keyboard or screen reader. The dark background and Mars-orange accent reflect the subject, and every color pair was checked to meet WCAG AA contrast.</p>
+        <p>The site is built with HTML5, one external CSS file, and one external JavaScript file. It is hosted for free with GitHub Pages.</p>
+      </section>
+
+      <section class="section" id="accessibility" aria-labelledby="a11y-title">
+        <h2 id="a11y-title">Accessibility features</h2>
+        <ul>
+          <li>A "Skip to main content" link at the top of every page.</li>
+          <li>Semantic landmarks (header, nav, main, footer) and one logical heading outline per page.</li>
+          <li>Descriptive alt text on every photo; decorative images use empty alt text.</li>
+          <li>A bright, visible focus outline for keyboard users.</li>
+          <li>Text and button colors that meet WCAG AA contrast ratios.</li>
+          <li>Buttons that report their state to screen readers with <code>aria-expanded</code> and <code>aria-pressed</code>.</li>
+          <li>Animations turn off when your device is set to reduce motion.</li>
+          <li>Form fields have visible labels, and required fields are checked by the browser.</li>
+          <li>All content still works if JavaScript is turned off.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="js-title">
+        <h2 id="js-title">JavaScript enhancements</h2>
+        <p>JavaScript adds extras on top of content that already works without it:</p>
+        <ul>
+          <li><strong>Mobile menu toggle:</strong> on small screens, the navigation collapses behind a Menu button.</li>
+          <li><strong>Gallery filter:</strong> buttons that show only the photos of one rover.</li>
+          <li><strong>FAQ show/hide:</strong> questions on Mars 101 expand and collapse.</li>
+          <li><strong>Mars weight calculator</strong> and a live count of Perseverance's days on Mars.</li>
+        </ul>
+      </section>
+
+      <!--
+        USER FEEDBACK SECTION
+        After you collect feedback from at least 3 people, replace the list items
+        below with the real changes you made, then delete this comment.
+      -->
+      <section class="section" id="feedback" aria-labelledby="feedback-title">
+        <h2 id="feedback-title">Changes made from user feedback</h2>
+        <p>Before publishing, three people tested this site on phones and computers and answered questions about navigation, readability, accessibility, and design. Here's what changed because of their feedback:</p>
+        <ul>
+          <li>[Change #1: what a tester said and what you changed]</li>
+          <li>[Change #2]</li>
+          <li>[Change #3]</li>
+        </ul>
+      </section>
+
+      <section class="section" id="credits" aria-labelledby="credits-title">
+        <h2 id="credits-title">Sources and image credits</h2>
+        <p>All photos come from the <a href="https://images.nasa.gov/">NASA Image and Video Library</a>. NASA images are generally not copyrighted, and each one is credited below. Facts were checked against NASA mission pages, including <a href="https://science.nasa.gov/mars/">NASA Science: Mars</a>.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="credits-caption">
+          <table class="credits">
+            <caption id="credits-caption">Image credits</caption>
+            <thead>
+              <tr>
+                <th scope="col">Image</th>
+                <th scope="col">Credit</th>
+                <th scope="col">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Newly Deployed Sojourner Rover</th><td>NASA/JPL</td><td><a href="https://images.nasa.gov/details/PIA01551">PIA01551 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">Rovers and Sojourner</th><td>NASA/JPL</td><td><a href="https://images.nasa.gov/details/PIA04422">PIA04422 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">Spirit Slipping in Soft Ground, Sol 1889</th><td>NASA/JPL-Caltech</td><td><a href="https://images.nasa.gov/details/PIA12002">PIA12002 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">The Opportunity Rover at Victoria Crater</th><td>NASA/JPL/University of Arizona</td><td><a href="https://images.nasa.gov/details/PIA08812">PIA08812 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">Mars Rover Opportunity's View of 'Orion Crater'</th><td>NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.</td><td><a href="https://images.nasa.gov/details/PIA21708">PIA21708 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">Looking Up at Mars Rover Curiosity in Buckskin Selfie</th><td>NASA/JPL-Caltech/MSSS</td><td><a href="https://images.nasa.gov/details/PIA19808">PIA19808 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">Curiosity's Selfie at the 'Mary Anning' Location</th><td>NASA/JPL-Caltech/MSSS</td><td><a href="https://images.nasa.gov/details/PIA24173">PIA24173 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">Perseverance's Selfie with Ingenuity</th><td>NASA/JPL-Caltech/MSSS</td><td><a href="https://images.nasa.gov/details/PIA24542">PIA24542 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">NASA's Ingenuity Mars Helicopter</th><td>NASA/JPL-Caltech</td><td><a href="https://images.nasa.gov/details/PIA23882">PIA23882 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">Perseverance's Three Forks Sample Depot Selfie</th><td>NASA/JPL-Caltech/MSSS</td><td><a href="https://images.nasa.gov/details/PIA25681">PIA25681 on images.nasa.gov</a></td></tr>
+              <tr><th scope="row">Perseverance's Selfie With 'Cheyava Falls'</th><td>NASA/JPL-Caltech/MSSS</td><td><a href="https://images.nasa.gov/details/PIA26344">PIA26344 on images.nasa.gov</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The site logo is an original drawing and is not a NASA logo. No NASA logos are used on this site.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Red Planet Rovers</strong> is a digital exhibit built for a Web Technologies course at the University of Arkansas at Little Rock.</p>
+          <p>Questions or feedback? Email <a href="mailto:REPLACE-WITH-YOUR-EMAIL@ualr.edu">REPLACE-WITH-YOUR-EMAIL@ualr.edu</a>.</p>
+        </div>
+        <div>
+          <h2 class="visually-hidden">Footer links</h2>
+          <ul>
+            <li><a href="about.html#credits">Image credits</a></li>
+            <li><a href="about.html#accessibility">Accessibility</a></li>
+            <li><a href="https://science.nasa.gov/mars/">NASA Mars Exploration</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer">This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
+    </div>
+  </footer>
+</body>
+</html>

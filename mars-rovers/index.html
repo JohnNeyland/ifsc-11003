@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Red Planet Rovers: a student-built digital exhibit about NASA's Mars rovers, from Sojourner in 1997 to Curiosity and Perseverance today.">
+  <meta name="author" content="John Neyland">
+  <title>Red Planet Rovers | NASA's Mars Rover Program</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/favicon.svg" alt="" width="32" height="32">
+        <span>Red Planet Rovers</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="rovers.html">The Rovers</a></li>
+          <li><a href="timeline.html">Timeline</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="mars-101.html">Mars 101</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">A digital exhibit</p>
+          <h1 id="hero-title">Five rovers. Almost three decades on Mars.</h1>
+          <p class="lead">Since 1997, NASA has sent five wheeled robots to the Red Planet. Each one went farther than the last, and together they changed what we know about water, climate, and the chance of past life on Mars.</p>
+          <div class="btn-row">
+            <a class="btn" href="rovers.html">Meet the rovers</a>
+            <a class="btn btn--ghost" href="timeline.html">See the timeline</a>
+          </div>
+        </div>
+        <figure>
+          <img src="images/perseverance-ingenuity-selfie.jpg"
+               alt="The Perseverance rover, a car-sized six-wheeled robot with a camera mast, sits on reddish Martian ground with the small Ingenuity helicopter standing a few meters behind it.">
+          <figcaption>Perseverance took this selfie with the Ingenuity helicopter on April 6, 2021. Image: NASA/JPL-Caltech/MSSS.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="numbers-title">
+      <div class="container">
+        <h2 id="numbers-title">The program by the numbers</h2>
+        <dl class="stats">
+          <div>
+            <dt>NASA rovers on Mars</dt>
+            <dd>5</dd>
+          </div>
+          <div>
+            <dt>Still driving today</dt>
+            <dd>2</dd>
+          </div>
+          <div>
+            <dt>Record distance driven (Perseverance)</dt>
+            <dd>28+ mi</dd>
+          </div>
+          <div>
+            <dt>Perseverance's days on Mars</dt>
+            <dd><span id="sol-counter">2,000+</span> sols</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="rovers-title">
+      <div class="container">
+        <h2 id="rovers-title">Meet the rovers</h2>
+        <p>Pick a rover to read its full mission profile: launch and landing, major discoveries, and the engineering that kept it rolling.</p>
+        <ul class="card-grid">
+          <li>
+            <article class="card">
+              <img src="images/sojourner-deployed.jpg" alt="The small, flat Sojourner rover sits on rocky Martian ground just after rolling down a ramp from the Pathfinder lander." loading="lazy">
+              <div class="card-body">
+                <span class="status status--complete">Mission complete</span>
+                <h3><a href="rovers.html#sojourner">Sojourner</a></h3>
+                <p>A microwave-oven-sized pioneer that proved a rover could work on Mars.</p>
+                <p class="card-meta">Landed 1997 · Ares Vallis</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <img src="images/spirit-soft-ground.jpg" alt="Wide-angle view from Spirit's front hazard camera showing pale, churned-up soil around the rover's wheels." loading="lazy">
+              <div class="card-body">
+                <span class="status status--complete">Mission complete</span>
+                <h3><a href="rovers.html#spirit">Spirit</a></h3>
+                <p>Planned for 90 days, it explored Gusev Crater for more than six years.</p>
+                <p class="card-meta">Landed 2004 · Gusev Crater</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <img src="images/opportunity-victoria-crater.jpg" alt="Orbital view looking down on the edge of Victoria Crater, where the tiny Opportunity rover is visible as a bright speck on the crater rim." loading="lazy">
+              <div class="card-body">
+                <span class="status status--complete">Mission complete</span>
+                <h3><a href="rovers.html#opportunity">Opportunity</a></h3>
+                <p>Found strong evidence of ancient water and drove a marathon in almost 15 years.</p>
+                <p class="card-meta">Landed 2004 · Meridiani Planum</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <img src="images/curiosity-buckskin-selfie.jpg" alt="Low-angle selfie of the Curiosity rover on the lower slopes of Mount Sharp, its mast rising against a hazy tan sky." loading="lazy">
+              <div class="card-body">
+                <span class="status status--active">Active</span>
+                <h3><a href="rovers.html#curiosity">Curiosity</a></h3>
+                <p>A nuclear-powered science lab climbing Mount Sharp inside Gale Crater.</p>
+                <p class="card-meta">Landed 2012 · Gale Crater</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <img src="images/perseverance-cheyava-falls.jpg" alt="Selfie of the Perseverance rover beside an arrowhead-shaped rock nicknamed Cheyava Falls, to the left of the rover." loading="lazy">
+              <div class="card-body">
+                <span class="status status--active">Active</span>
+                <h3><a href="rovers.html#perseverance">Perseverance</a></h3>
+                <p>Searching for signs of ancient life and collecting rock samples in Jezero Crater.</p>
+                <p class="card-meta">Landed 2021 · Jezero Crater</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="why-title">
+      <div class="container">
+        <h2 id="why-title">Why send rovers instead of just orbiters?</h2>
+        <p>Orbiters map the whole planet, but they can't touch it. A rover can drive up to a single rock, brush away the dust, drill into it, and study what's inside. That close-up work is how scientists learned that liquid water once flowed across Mars and that some places could have supported microbial life.</p>
+        <p>Want the basics about Mars itself first? Start with <a href="mars-101.html">Mars 101</a>, or read NASA's own <a href="https://science.nasa.gov/mars/">Mars overview at science.nasa.gov</a> (opens NASA's website).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Red Planet Rovers</strong> is a digital exhibit built for a Web Technologies course at the University of Arkansas at Little Rock.</p>
+          <p>Questions or feedback? Email <a href="mailto:REPLACE-WITH-YOUR-EMAIL@ualr.edu">REPLACE-WITH-YOUR-EMAIL@ualr.edu</a>.</p>
+        </div>
+        <div>
+          <h2 class="visually-hidden">Footer links</h2>
+          <ul>
+            <li><a href="about.html#credits">Image credits</a></li>
+            <li><a href="about.html#accessibility">Accessibility</a></li>
+            <li><a href="https://science.nasa.gov/mars/">NASA Mars Exploration</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer">This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
+    </div>
+  </footer>
+</body>
+</html>

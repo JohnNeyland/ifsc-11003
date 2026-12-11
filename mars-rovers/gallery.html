@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A gallery of public-domain NASA images of the Sojourner, Spirit, Opportunity, Curiosity, and Perseverance Mars rovers.">
+  <meta name="author" content="John Neyland">
+  <title>Gallery | Red Planet Rovers</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/favicon.svg" alt="" width="32" height="32">
+        <span>Red Planet Rovers</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rovers.html">The Rovers</a></li>
+          <li><a href="timeline.html">Timeline</a></li>
+          <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="mars-101.html">Mars 101</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-hero">
+      <div class="container">
+        <p class="eyebrow">From the NASA Image Library</p>
+        <h1>Rover Gallery</h1>
+        <p class="lead">Select any photo to open the full-size image. Every image here is a public-domain photo from NASA's Image and Video Library.</p>
+      </div>
+    </div>
+
+    <div class="container section">
+      <!-- Filter buttons stay hidden until JavaScript turns them on. Without JS, all photos show. -->
+      <div class="filter-bar" role="group" aria-label="Filter photos by rover" hidden>
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All rovers</button>
+        <button class="filter-btn" type="button" data-filter="sojourner" aria-pressed="false">Sojourner</button>
+        <button class="filter-btn" type="button" data-filter="mer" aria-pressed="false">Spirit &amp; Opportunity</button>
+        <button class="filter-btn" type="button" data-filter="curiosity" aria-pressed="false">Curiosity</button>
+        <button class="filter-btn" type="button" data-filter="perseverance" aria-pressed="false">Perseverance &amp; Ingenuity</button>
+      </div>
+
+      <ul class="gallery">
+        <li data-rover="sojourner">
+          <figure>
+            <a href="images/sojourner-deployed.jpg">
+              <img src="images/sojourner-deployed.jpg" alt="The small, flat Sojourner rover sits on rocky Martian ground just after rolling down a ramp from the Pathfinder lander." loading="lazy">
+            </a>
+            <figcaption>Newly deployed Sojourner, 1997<small>NASA/JPL · PIA01551</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="mer">
+          <figure>
+            <a href="images/mer-and-sojourner.jpg">
+              <img src="images/mer-and-sojourner.jpg" alt="A Mars Exploration Rover, the same design as Spirit and Opportunity, displayed next to the much smaller flight spare of the Sojourner rover." loading="lazy">
+            </a>
+            <figcaption>Twin rover design beside a Sojourner spare<small>NASA/JPL · PIA04422</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="mer">
+          <figure>
+            <a href="images/spirit-soft-ground.jpg">
+              <img src="images/spirit-soft-ground.jpg" alt="Wide-angle view from Spirit's front hazard camera showing pale, churned-up soil around the rover's wheels." loading="lazy">
+            </a>
+            <figcaption>Spirit slipping in soft ground, 2009<small>NASA/JPL-Caltech · PIA12002</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="mer">
+          <figure>
+            <a href="images/opportunity-victoria-crater.jpg">
+              <img src="images/opportunity-victoria-crater.jpg" alt="Orbital view looking down on the edge of Victoria Crater, where the tiny Opportunity rover is visible as a bright speck on the crater rim." loading="lazy">
+            </a>
+            <figcaption>Opportunity at Victoria Crater, seen from orbit<small>NASA/JPL/University of Arizona · PIA08812</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="mer">
+          <figure>
+            <a href="images/opportunity-orion-crater.jpg">
+              <img src="images/opportunity-orion-crater.jpg" alt="View from Opportunity of a small, shallow crater with a rim of scattered rocks on a tan, dusty slope." loading="lazy">
+            </a>
+            <figcaption>Opportunity's view of "Orion Crater," 2017<small>NASA/JPL-Caltech/Cornell/ASU · PIA21708</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="curiosity">
+          <figure>
+            <a href="images/curiosity-buckskin-selfie.jpg">
+              <img src="images/curiosity-buckskin-selfie.jpg" alt="Low-angle selfie of the Curiosity rover on the lower slopes of Mount Sharp, its mast rising against a hazy tan sky." loading="lazy">
+            </a>
+            <figcaption>Curiosity's "Buckskin" selfie, 2015<small>NASA/JPL-Caltech/MSSS · PIA19808</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="curiosity">
+          <figure>
+            <a href="images/curiosity-mary-anning-selfie.jpg">
+              <img src="images/curiosity-mary-anning-selfie.jpg" alt="Selfie of the Curiosity rover on flat, pale rock at a site nicknamed Mary Anning, with gentle hills behind it." loading="lazy">
+            </a>
+            <figcaption>Curiosity at "Mary Anning," 2020<small>NASA/JPL-Caltech/MSSS · PIA24173</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="perseverance">
+          <figure>
+            <a href="images/perseverance-ingenuity-selfie.jpg">
+              <img src="images/perseverance-ingenuity-selfie.jpg" alt="The Perseverance rover, a car-sized six-wheeled robot with a camera mast, sits on reddish Martian ground with the small Ingenuity helicopter standing a few meters behind it." loading="lazy">
+            </a>
+            <figcaption>Perseverance with Ingenuity, 2021<small>NASA/JPL-Caltech/MSSS · PIA24542</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="perseverance">
+          <figure>
+            <a href="images/ingenuity-helicopter.jpg">
+              <img src="images/ingenuity-helicopter.jpg" alt="The Ingenuity helicopter flight model: a small box-shaped body with two stacked rotors and a solar panel on top, standing on four thin legs." loading="lazy">
+            </a>
+            <figcaption>The Ingenuity helicopter before launch<small>NASA/JPL-Caltech · PIA23882</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="perseverance">
+          <figure>
+            <a href="images/perseverance-sample-depot.jpg">
+              <img src="images/perseverance-sample-depot.jpg" alt="Selfie of the Perseverance rover in Jezero Crater with a small sample tube lying on the ground in front of it." loading="lazy">
+            </a>
+            <figcaption>Perseverance at the "Three Forks" sample depot, 2023<small>NASA/JPL-Caltech/MSSS · PIA25681</small></figcaption>
+          </figure>
+        </li>
+        <li data-rover="perseverance">
+          <figure>
+            <a href="images/perseverance-cheyava-falls.jpg">
+              <img src="images/perseverance-cheyava-falls.jpg" alt="Selfie of the Perseverance rover beside an arrowhead-shaped rock nicknamed Cheyava Falls, to the left of the rover." loading="lazy">
+            </a>
+            <figcaption>Perseverance with "Cheyava Falls," 2024<small>NASA/JPL-Caltech/MSSS · PIA26344</small></figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Red Planet Rovers</strong> is a digital exhibit built for a Web Technologies course at the University of Arkansas at Little Rock.</p>
+          <p>Questions or feedback? Email <a href="mailto:REPLACE-WITH-YOUR-EMAIL@ualr.edu">REPLACE-WITH-YOUR-EMAIL@ualr.edu</a>.</p>
+        </div>
+        <div>
+          <h2 class="visually-hidden">Footer links</h2>
+          <ul>
+            <li><a href="about.html#credits">Image credits</a></li>
+            <li><a href="about.html#accessibility">Accessibility</a></li>
+            <li><a href="https://science.nasa.gov/mars/">NASA Mars Exploration</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer">This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
+    </div>
+  </footer>
+</body>
+</html>

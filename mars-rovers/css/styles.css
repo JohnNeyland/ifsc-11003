@@ -1,0 +1,845 @@
+/* ==========================================================
+   Red Planet Rovers - main stylesheet
+   Mobile-first: base styles are for phones, then media
+   queries add bigger layouts at 640px and 900px.
+   ========================================================== */
+
+/* ---------- 1. Color and font variables ---------- */
+:root {
+  --color-bg: #13100e;          /* page background */
+  --color-surface: #1e1916;     /* cards and header */
+  --color-surface-2: #2a221d;   /* hover color, table stripes */
+  --color-border: #3d322b;
+  --color-text: #f4eee8;        /* main text */
+  --color-muted: #cbbdb1;       /* secondary text */
+  --color-accent: #ef7d45;      /* Mars orange */
+  --color-accent-light: #f7b78f;
+  --color-on-accent: #1a0f08;   /* dark text on orange buttons */
+  --color-focus: #ffd166;       /* keyboard focus outline */
+
+  --font-heading: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+  --font-body: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* ---------- 2. Base styles ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.25rem; }
+
+p {
+  margin: 0 0 16px;
+  max-width: 70ch;
+}
+
+a {
+  color: var(--color-accent-light);
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* A bright outline shows keyboard users where they are */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* ---------- 3. Helper classes ---------- */
+.container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Hides text visually but keeps it for screen readers */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Skip link: hidden above the page until it gets keyboard focus */
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 16px;
+  z-index: 100;
+  padding: 8px 16px;
+  background-color: var(--color-focus);
+  color: #000000;
+  font-weight: bold;
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+.eyebrow {
+  margin-bottom: 8px;
+  font-size: 0.875rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.lead {
+  font-size: 1.2rem;
+  color: var(--color-muted);
+}
+
+.section {
+  padding: 56px 0;
+}
+
+.section--alt {
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* ---------- 4. Header and navigation ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.logo img {
+  width: 32px;
+  height: 32px;
+}
+
+/* The Menu button (only used on small screens) */
+.nav-toggle {
+  padding: 10px 16px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav-toggle-icon {
+  display: none;
+}
+
+.site-nav {
+  width: 100%;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: block;
+  padding: 10px 14px;
+  color: var(--color-text);
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.site-nav a:hover {
+  background-color: var(--color-surface-2);
+}
+
+/* Highlight the link for the page you are on */
+.site-nav a[aria-current="page"] {
+  color: var(--color-on-accent);
+  background-color: var(--color-accent);
+}
+
+/* When JavaScript is on, small screens hide the menu until the button is clicked */
+.js .site-nav {
+  display: none;
+}
+
+.js .site-nav.open {
+  display: block;
+}
+
+.js .site-nav ul {
+  flex-direction: column;
+  padding-bottom: 8px;
+}
+
+/* ---------- 5. Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--color-on-accent);
+  background-color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  color: var(--color-on-accent);
+  background-color: var(--color-accent-light);
+  border-color: var(--color-accent-light);
+}
+
+.btn--ghost {
+  color: var(--color-text);
+  background-color: transparent;
+  border-color: var(--color-muted);
+}
+
+.btn--ghost:hover {
+  color: var(--color-text);
+  background-color: var(--color-surface-2);
+  border-color: var(--color-muted);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+/* ---------- 6. Hero (top of home page) ---------- */
+.hero {
+  padding: 56px 0;
+}
+
+.hero-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.hero figure,
+.rover figure {
+  margin: 0;
+}
+
+.hero img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: var(--color-surface-2);
+}
+
+.hero figcaption,
+.rover figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.page-hero {
+  padding: 40px 0 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* ---------- 7. Rover cards (home page) ---------- */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card-grid li {
+  flex: 1 1 300px;
+}
+
+.card {
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.card:hover {
+  border-color: var(--color-accent);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: var(--color-surface-2);
+}
+
+.card-body {
+  padding: 24px;
+}
+
+.card-body p {
+  color: var(--color-muted);
+}
+
+.card-meta {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.status {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 10px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  border: 1px solid;
+  border-radius: 30px;
+}
+
+.status--active { color: #8be0a4; }
+.status--complete { color: var(--color-muted); }
+
+/* ---------- 8. Number boxes (home and Mars 101) ---------- */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 0 0 24px;
+}
+
+.stats div {
+  flex: 1 1 160px;
+  padding: 24px;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.stats dt {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+
+.stats dd {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--color-accent);
+}
+
+/* ---------- 9. Rover profiles (rovers.html) ---------- */
+.rover {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 40px 0;
+  border-bottom: 1px solid var(--color-border);
+  scroll-margin-top: 80px; /* stops the sticky header from covering the heading */
+}
+
+.rover img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: var(--color-surface-2);
+}
+
+.fact-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 16px 0;
+  padding: 16px;
+  background-color: var(--color-surface);
+  border-radius: 12px;
+}
+
+.fact-list dt {
+  width: 40%;
+  font-weight: bold;
+  color: var(--color-accent-light);
+}
+
+.fact-list dd {
+  width: 60%;
+  margin: 0 0 8px;
+}
+
+/* "Jump to a rover" links */
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc a {
+  display: inline-block;
+  padding: 10px 16px;
+  color: var(--color-text);
+  text-decoration: none;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 30px;
+}
+
+.toc a:hover {
+  border-color: var(--color-accent);
+}
+
+/* ---------- 10. Tables ---------- */
+.table-wrap {
+  overflow-x: auto; /* lets wide tables scroll sideways on phones */
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+}
+
+caption {
+  padding: 16px;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--color-border);
+}
+
+thead th {
+  color: var(--color-on-accent);
+  background-color: var(--color-accent);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--color-surface);
+}
+
+tbody th {
+  color: var(--color-accent-light);
+}
+
+/* ---------- 11. Timeline ---------- */
+.timeline {
+  margin: 0;
+  padding: 0 0 0 24px;
+  list-style: none;
+  border-left: 3px solid var(--color-accent);
+}
+
+.timeline li {
+  margin-bottom: 24px;
+  padding: 16px 24px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.timeline time {
+  display: block;
+  font-weight: bold;
+  color: var(--color-accent);
+}
+
+.timeline h2 {
+  margin: 4px 0 8px;
+  font-size: 1.25rem;
+}
+
+.timeline p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+/* ---------- 12. Gallery ---------- */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filter-bar[hidden] {
+  display: none;
+}
+
+.filter-btn {
+  padding: 10px 18px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  border-color: var(--color-accent);
+}
+
+.filter-btn[aria-pressed="true"] {
+  color: var(--color-on-accent);
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery li {
+  flex: 1 1 250px;
+}
+
+.gallery li[hidden] {
+  display: none;
+}
+
+.gallery figure {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  background-color: var(--color-surface-2);
+}
+
+.gallery a:hover img {
+  opacity: 0.85;
+}
+
+.gallery figcaption {
+  padding: 16px;
+  font-size: 0.95rem;
+}
+
+.gallery figcaption small {
+  display: block;
+  margin-top: 4px;
+  color: var(--color-muted);
+}
+
+/* ---------- 13. Forms (calculator and contact form) ---------- */
+.calc {
+  padding: 24px;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+}
+
+.calc fieldset {
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+}
+
+.calc legend {
+  margin-bottom: 8px;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-muted);
+  border-radius: 8px;
+}
+
+.hint {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.calc output {
+  display: block;
+  margin-top: 16px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--color-accent-light);
+}
+
+.two-col {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.two-col > * {
+  flex: 1;
+}
+
+/* ---------- 14. FAQ ---------- */
+.faq {
+  border-top: 1px solid var(--color-border);
+}
+
+.faq-q {
+  margin: 0;
+  padding-top: 16px;
+  font-size: 1.15rem;
+}
+
+.faq-btn {
+  width: 100%;
+  padding: 16px 0;
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: bold;
+  text-align: left;
+  color: var(--color-text);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.faq-btn::after {
+  content: " +";
+  color: var(--color-accent);
+}
+
+.faq-btn[aria-expanded="true"]::after {
+  content: " -";
+}
+
+.faq-btn:hover {
+  color: var(--color-accent-light);
+}
+
+/* When JS turns questions into buttons, remove the extra top padding */
+.js .faq-q {
+  padding-top: 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.faq-a {
+  padding: 8px 0 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.faq-a p {
+  color: var(--color-muted);
+}
+
+/* ---------- 15. Footer ---------- */
+.site-footer {
+  margin-top: 56px;
+  padding: 40px 0;
+  font-size: 0.95rem;
+  color: var(--color-muted);
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+}
+
+.footer-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer li {
+  margin-bottom: 6px;
+}
+
+.disclaimer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  font-style: italic;
+}
+
+/* ==========================================================
+   16. Tablet and up (640px and wider)
+   ========================================================== */
+@media (min-width: 640px) {
+  h1 { font-size: 2.8rem; }
+
+  .footer-grid {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+/* ==========================================================
+   17. Desktop (900px and wider)
+   ========================================================== */
+@media (min-width: 900px) {
+  h1 { font-size: 3.3rem; }
+  h2 { font-size: 2rem; }
+
+  /* Show the full menu and hide the Menu button */
+  .nav-toggle {
+    display: none;
+  }
+
+  .site-nav,
+  .js .site-nav {
+    display: block;
+    width: auto;
+  }
+
+  .js .site-nav ul {
+    flex-direction: row;
+    padding-bottom: 0;
+  }
+
+  /* Text and picture side by side */
+  .hero-grid,
+  .two-col {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .hero-grid > * {
+    flex: 1;
+  }
+
+  .hero img {
+    height: 400px;
+  }
+
+  .rover {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .rover figure {
+    flex: 2;
+  }
+
+  .rover > div {
+    flex: 3;
+  }
+
+  /* Every other rover puts its picture on the right */
+  .rover:nth-of-type(even) {
+    flex-direction: row-reverse;
+  }
+}
+
+/* Turn off smooth effects for people who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none;
+    animation: none;
+  }
+}
