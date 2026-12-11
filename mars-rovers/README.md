@@ -15,7 +15,7 @@ A multi-page digital exhibit about NASA's Mars Rover Program, built as the final
 | `mars-101.html` | Mars facts, a weight calculator and an FAQ |
 | `about.html` | Design goals, accessibility features, feedback changes, image credits |
 | `contact.html` | Contact form (opens the visitor's email app) |
-| `404.html` | Custom "page not found" page that GitHub Pages shows for broken links |
+| `404.html` | Friendly "page not found" page |
 
 ## Folder structure
 
