@@ -48,7 +48,7 @@ All photos are public domain from the [NASA Image and Video Library](https://ima
 
 - W3C Nu HTML Checker: 0 errors on all 8 pages
 - axe-core (WCAG 2.1 AA): 0 violations at desktop and mobile widths
-- WAVE and Lighthouse: run on the live site (screenshots submitted on Blackboard)
+- WAVE: 0 errors and 0 contrast errors on the live site (screenshots submitted on Blackboard)
 
 ---
 This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.
