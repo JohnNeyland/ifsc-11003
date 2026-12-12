@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Positioning Lab: Exercise 3 - Absolute</title>
+  <title>Positioning Lab: Exercise 1 - Float</title>
   <style>
     /* ---------------Box Sizing----------------- */
     html {
@@ -53,43 +53,31 @@
       padding: 50px;
     }
 
-    /* exercise 3 */
+    /* exercise 1 */
+    #wrapper {
+      padding: 20px;
+      overflow: auto;
+    }
     #navy,
     #teal,
     #blue,
     #aqua {
-      position: absolute;
-      width: 150px;
+      float: left;
+      width: 369px;  /* (758px of space - 20px gap) / 2 */
       height: 150px;
+      margin-bottom: 20px;
     }
-    #navy {
-      top: 0;
-      left: 0;
-    }
-    #teal {
-      top: 0;
-      right: 0;
-    }
+    #navy,
     #blue {
-      bottom: 0;
-      left: 0;
-    }
-    #aqua {
-      bottom: 0;
-      right: 0;
-    }
-    #wrapper {
-      padding: 20px;
+      margin-right: 20px;
     }
     #footer {
-      width: 150px;
-      height: 150px;
-      margin: 0 auto;
+      clear: both;
     }
   </style>
 </head>
 <body>
-  <h1>Exercise 3 - Absolute</h1>
+  <h1>Exercise 1 - Float</h1>
   <section id="wrapper">
     <div id="navy">Navy</div>
     <div id="teal">Teal</div>

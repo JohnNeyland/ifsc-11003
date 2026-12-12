@@ -253,9 +253,6 @@ textarea:focus {
   border-color: var(--color-muted);
 }
 
-
-}
-
 /* hero (top of home page) */
 .hero {
   padding: 56px 0;
