@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Tahoma, Geneva, sans-serif;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+/* Photo gallery */
+#slideshow {
+  width: 100%;
+  max-width: 640px;
+  height: 356px;
+  margin: 0 auto;
+  padding: 15px;
+  background-color: #ececec;
+  border: 1px solid #dddddd;
+}
+
+#slideshow img {
+  width: 100%;
+  max-width: 610px;
+  height: auto;
+}
+
+/* Fact rotator */
+#quotes {
+  max-width: 640px;
+  min-height: 100px;
+  padding: 20px;
+  background-color: #ececec;
+}
+
+#quotes p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+/* News ticker */
+#ticker {
+  max-width: 640px;
+  height: 30px;
+  margin: 0;
+  padding: 10px 20px;
+  list-style: none;
+  overflow: hidden;
+  color: #ffffff;
+  background-color: #001f3f;
+}
+
+#ticker li {
+  line-height: 30px;
+}

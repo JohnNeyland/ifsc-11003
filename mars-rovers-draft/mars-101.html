@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mars 101: quick facts about the Red Planet, a Mars weight calculator, and answers to common questions about how NASA's rovers work.">
+  <meta name="author" content="John Neyland">
+  <title>Mars 101 | Red Planet Rovers</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/favicon.svg" alt="" width="32" height="32">
+        <span>Red Planet Rovers</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rovers.html">The Rovers</a></li>
+          <li><a href="timeline.html">Timeline</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="mars-101.html" aria-current="page">Mars 101</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Know the planet</p>
+        <h1>Mars 101</h1>
+        <p class="lead">The conditions every rover has to survive, and a few answers to questions people ask most.</p>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="facts-title">
+      <div class="container">
+        <h2 id="facts-title">Quick facts</h2>
+        <dl class="stats">
+          <div>
+            <dt>Length of a day (a "sol")</dt>
+            <dd>24 h 39 m</dd>
+          </div>
+          <div>
+            <dt>Length of a year</dt>
+            <dd>687 days</dd>
+          </div>
+          <div>
+            <dt>Gravity compared to Earth</dt>
+            <dd>38%</dd>
+          </div>
+          <div>
+            <dt>Average temperature</dt>
+            <dd>&minus;80&nbsp;&deg;F</dd>
+          </div>
+          <div>
+            <dt>Main gas in the air</dt>
+            <dd>CO<sub>2</sub></dd>
+          </div>
+          <div>
+            <dt>Moons</dt>
+            <dd>2</dd>
+          </div>
+        </dl>
+        <p>Mars is the fourth planet from the Sun. Its red color comes from iron oxide, basically rust, in the dust. The air is less than 1% as thick as Earth's, so liquid water can't last on the surface today.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="calc-title">
+      <div class="container two-col">
+        <div>
+          <h2 id="calc-title">What would you weigh on Mars?</h2>
+          <p>Mars has about 38% of Earth's gravity, so everything weighs a lot less there. That's one reason rover engineers can't fully test their designs on Earth: a rover that's easy to drive on Mars is almost three times heavier here.</p>
+          <p>To do the math yourself, multiply your Earth weight by 0.38.</p>
+        </div>
+        <form class="calc" id="weight-form">
+          <fieldset>
+            <legend>Mars weight calculator</legend>
+            <div class="field">
+              <label for="earth-weight">Your weight on Earth</label>
+              <input id="earth-weight" name="earth-weight" type="number" inputmode="decimal" min="1" max="1500" step="0.1" required aria-describedby="weight-hint">
+              <span class="hint" id="weight-hint">Enter a number between 1 and 1,500.</span>
+            </div>
+            <div class="field">
+              <label for="weight-unit">Unit</label>
+              <select id="weight-unit" name="weight-unit">
+                <option value="lb">Pounds (lb)</option>
+                <option value="kg">Kilograms (kg)</option>
+              </select>
+            </div>
+          </fieldset>
+          <button class="btn" type="submit">Calculate</button>
+          <output id="weight-result" for="earth-weight weight-unit" aria-live="polite"></output>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div class="faq" data-accordion>
+          <h3 class="faq-q">Can someone drive a rover with a joystick?</h3>
+          <div class="faq-a">
+            <p>No. Depending on where Earth and Mars are in their orbits, a radio signal takes roughly 5 to 20 minutes to travel one way. Engineers plan each day's drive ahead of time, send the commands, and newer rovers use onboard software to steer around hazards on their own.</p>
+          </div>
+
+          <h3 class="faq-q">How does a rover take a selfie?</h3>
+          <div class="faq-a">
+            <p>A camera on the end of the robotic arm takes dozens of photos while the arm moves. Engineers stitch them into one image, which is why the arm itself mostly disappears from the final picture.</p>
+          </div>
+
+          <h3 class="faq-q">Why did newer rovers switch from solar to nuclear power?</h3>
+          <div class="faq-a">
+            <p>Martian dust settles on solar panels and dust storms block sunlight. A dust storm ended Opportunity's mission in 2018. Curiosity and Perseverance use a nuclear power source that makes heat and electricity day and night, in any season.</p>
+          </div>
+
+          <h3 class="faq-q">Will Perseverance's rock samples come to Earth?</h3>
+          <div class="faq-a">
+            <p>Perseverance has sealed dozens of rock and soil samples in tubes, and left some on the ground as a backup depot. Plans for a mission to bring them home are still being worked out, so no return date has been set.</p>
+          </div>
+        </div>
+        <p>Want to go deeper? NASA's <a href="https://science.nasa.gov/mars/facts/">Mars facts page</a> has more details.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Red Planet Rovers</strong> is a digital exhibit built for a Web Technologies course at the University of Arkansas at Little Rock.</p>
+          <p>Questions or feedback? Email <a href="mailto:johnneyland25@gmail.com">johnneyland25@gmail.com</a>.</p>
+        </div>
+        <div>
+          <h2 class="visually-hidden">Footer links</h2>
+          <ul>
+            <li><a href="about.html#credits">Image credits</a></li>
+            <li><a href="about.html#accessibility">Accessibility</a></li>
+            <li><a href="https://science.nasa.gov/mars/">NASA Mars Exploration</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="disclaimer">This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this work.</p>
+    </div>
+  </footer>
+</body>
+</html>
