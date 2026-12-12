@@ -253,17 +253,7 @@ textarea:focus {
   border-color: var(--color-muted);
 }
 
-.btn--ghost:hover {
-  color: var(--color-text);
-  background-color: var(--color-surface-2);
-  border-color: var(--color-muted);
-}
 
-.btn-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 24px;
 }
 
 /* hero (top of home page) */
@@ -829,3 +819,14 @@ tbody th {
     animation: none;
   }
 }
+.btn--ghost:hover {
+  color: var(--color-text);
+  background-color: var(--color-surface-2);
+  border-color: var(--color-muted);
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
