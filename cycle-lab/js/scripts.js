@@ -4,7 +4,7 @@ $(document).ready(function () {
   // Photo gallery: fade between images every 3 seconds
   $('#slideshow').cycle({
     fx: 'fade',
-    timeout: 3000
+    timeout: 4000
   });
 
   // Fact rotator: fade between facts every 5 seconds
